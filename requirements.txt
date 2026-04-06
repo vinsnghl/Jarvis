@@ -1,0 +1,5 @@
+openai-whisper
+openai
+pyaudio
+pygame
+python-dotenv
